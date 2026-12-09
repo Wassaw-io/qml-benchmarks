@@ -1,0 +1,16 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Private handoff & raw OCR transcript (keep untracked)
+HANDOFF.md
+qml-chat-ocr.txt

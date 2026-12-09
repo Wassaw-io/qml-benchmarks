@@ -1,0 +1,317 @@
+{
+  "n_seeds": 10,
+  "case_study_1": {
+    "synthetic_crossover": {
+      "60": {
+        "Logistic Regression": {
+          "acc_mean": 0.6133333333333333,
+          "acc_std": 0.11674600476945507,
+          "f1_mean": 0.15238095238095237,
+          "f1_std": 0.2103399209330469
+        },
+        "Classical SVM (RBF)": {
+          "acc_mean": 0.6533333333333333,
+          "acc_std": 0.12491972731160174,
+          "f1_mean": 0.17666666666666667,
+          "f1_std": 0.20233208249048956
+        },
+        "Classical SVM (RBF, CV)": {
+          "acc_mean": 0.6399999999999999,
+          "acc_std": 0.13407202781331873,
+          "f1_mean": 0.1935714285714286,
+          "f1_std": 0.24066352910310862
+        },
+        "Random Forest": {
+          "acc_mean": 0.6399999999999999,
+          "acc_std": 0.10517475169954872,
+          "f1_mean": 0.23547619047619045,
+          "f1_std": 0.1867095424309959
+        },
+        "Quantum SVM (ZZ-Map)": {
+          "acc_mean": 0.82,
+          "acc_std": 0.08916623398995059,
+          "f1_mean": 0.6571284271284272,
+          "f1_std": 0.1978587535961894
+        }
+      },
+      "120": {
+        "Logistic Regression": {
+          "acc_mean": 0.6866666666666666,
+          "acc_std": 0.047661356865616046,
+          "f1_mean": 0.11409864645158763,
+          "f1_std": 0.133549567976141
+        },
+        "Classical SVM (RBF)": {
+          "acc_mean": 0.6733333333333333,
+          "acc_std": 0.07166451331820932,
+          "f1_mean": 0.10818713450292397,
+          "f1_std": 0.1886965749822431
+        },
+        "Classical SVM (RBF, CV)": {
+          "acc_mean": 0.7100000000000002,
+          "acc_std": 0.07209390310003708,
+          "f1_mean": 0.2891841491841492,
+          "f1_std": 0.19167133377246232
+        },
+        "Random Forest": {
+          "acc_mean": 0.6799999999999999,
+          "acc_std": 0.07062332703142535,
+          "f1_mean": 0.290546953046953,
+          "f1_std": 0.2422258931531619
+        },
+        "Quantum SVM (ZZ-Map)": {
+          "acc_mean": 0.9100000000000001,
+          "acc_std": 0.03531166351571267,
+          "f1_mean": 0.842832167832168,
+          "f1_std": 0.06926155379153083
+        }
+      },
+      "200": {
+        "Logistic Regression": {
+          "acc_mean": 0.692,
+          "acc_std": 0.04442221666388714,
+          "f1_mean": 0.01818181818181818,
+          "f1_std": 0.0574959574576069
+        },
+        "Classical SVM (RBF)": {
+          "acc_mean": 0.6819999999999999,
+          "acc_std": 0.056134758493389024,
+          "f1_mean": 0.05048221343873518,
+          "f1_std": 0.08858496910690929
+        },
+        "Classical SVM (RBF, CV)": {
+          "acc_mean": 0.724,
+          "acc_std": 0.04971027168615266,
+          "f1_mean": 0.33037465311281344,
+          "f1_std": 0.19877784025539236
+        },
+        "Random Forest": {
+          "acc_mean": 0.704,
+          "acc_std": 0.07988881162104128,
+          "f1_mean": 0.3090537683731876,
+          "f1_std": 0.1578686455026524
+        },
+        "Quantum SVM (ZZ-Map)": {
+          "acc_mean": 0.9800000000000001,
+          "acc_std": 0.021081851067789217,
+          "f1_mean": 0.9662671067944901,
+          "f1_std": 0.03421453592065888
+        }
+      },
+      "320": {
+        "Logistic Regression": {
+          "acc_mean": 0.69,
+          "acc_std": 0.05163977794943221,
+          "f1_mean": 0.005714285714285714,
+          "f1_std": 0.018070158058105024
+        },
+        "Classical SVM (RBF)": {
+          "acc_mean": 0.7062499999999999,
+          "acc_std": 0.032940392293420606,
+          "f1_mean": 0.08290421455938699,
+          "f1_std": 0.12691444506467375
+        },
+        "Classical SVM (RBF, CV)": {
+          "acc_mean": 0.76125,
+          "acc_std": 0.03606032753903134,
+          "f1_mean": 0.4969352427940765,
+          "f1_std": 0.12369019524274388
+        },
+        "Random Forest": {
+          "acc_mean": 0.7050000000000001,
+          "acc_std": 0.03641962230568695,
+          "f1_mean": 0.3065316499369656,
+          "f1_std": 0.13704553608076803
+        },
+        "Quantum SVM (ZZ-Map)": {
+          "acc_mean": 0.9850000000000001,
+          "acc_std": 0.017480147469502536,
+          "f1_mean": 0.9741389669987919,
+          "f1_std": 0.03304804787461133
+        }
+      },
+      "500": {
+        "Logistic Regression": {
+          "acc_mean": 0.6967999999999999,
+          "acc_std": 0.026786397874875047,
+          "f1_mean": 0.01568627450980392,
+          "f1_std": 0.049604355453621636
+        },
+        "Classical SVM (RBF)": {
+          "acc_mean": 0.696,
+          "acc_std": 0.0365634912021389,
+          "f1_mean": 0.08253396463199993,
+          "f1_std": 0.08779337528211907
+        },
+        "Classical SVM (RBF, CV)": {
+          "acc_mean": 0.7864,
+          "acc_std": 0.0317881878830626,
+          "f1_mean": 0.5902365600753262,
+          "f1_std": 0.08888044853998246
+        },
+        "Random Forest": {
+          "acc_mean": 0.7424,
+          "acc_std": 0.019523205565571352,
+          "f1_mean": 0.4142355034707846,
+          "f1_std": 0.0773243568545642
+        },
+        "Quantum SVM (ZZ-Map)": {
+          "acc_mean": 0.9959999999999999,
+          "acc_std": 0.005656854249492385,
+          "f1_mean": 0.9936883116883116,
+          "f1_std": 0.008715389460442431
+        }
+      }
+    },
+    "breast_cancer_n120": {
+      "Logistic Regression": {
+        "acc_mean": 0.9433333333333334,
+        "acc_std": 0.03865006029094685,
+        "f1_mean": 0.9579205753595998,
+        "f1_std": 0.028225308869343862
+      },
+      "Classical SVM (RBF)": {
+        "acc_mean": 0.95,
+        "acc_std": 0.03600411499115477,
+        "f1_mean": 0.9621179904106733,
+        "f1_std": 0.02670050310131003
+      },
+      "Classical SVM (RBF, CV)": {
+        "acc_mean": 0.9400000000000001,
+        "acc_std": 0.04097575314352393,
+        "f1_mean": 0.9545131433963269,
+        "f1_std": 0.029847310841700527
+      },
+      "Random Forest": {
+        "acc_mean": 0.9233333333333335,
+        "acc_std": 0.031622776601683784,
+        "f1_mean": 0.9398703967125019,
+        "f1_std": 0.0238937218588786
+      },
+      "Quantum SVM (ZZ-Map)": {
+        "acc_mean": 0.8133333333333332,
+        "acc_std": 0.06324555320336761,
+        "f1_mean": 0.8614218013728416,
+        "f1_std": 0.04324990645738516
+      }
+    },
+    "kta_synthetic": {
+      "rbf": 0.04501776336048744,
+      "zz": 0.18880906459331068,
+      "lift": 0.14379130123282324,
+      "verdict": "GO \u2014 Quantum ZZ-Map aligns measurably better than RBF."
+    },
+    "kta_breast_cancer": {
+      "rbf": 0.5875543660956442,
+      "zz": 0.20260366045167919,
+      "lift": -0.38495070564396494,
+      "verdict": "NO-GO \u2014 Classical RBF aligns better or equally; use classical ML."
+    }
+  },
+  "case_study_2": {
+    "synthetic_churn": {
+      "Lasso (L1 Top-K)": {
+        "auc_mean": 0.9800563912224192,
+        "auc_std": 0.016200954708794377,
+        "cost_mean": 780.0,
+        "cost_std": 131.65611772087667,
+        "lift_per_100_mean": 0.06370367016156765,
+        "compliance_rate": 0.1,
+        "energy_mean": null,
+        "elapsed_mean_sec": null
+      },
+      "Greedy Forward (Top-K)": {
+        "auc_mean": 0.9532761784358209,
+        "auc_std": 0.0573188206061986,
+        "cost_mean": 950.0,
+        "cost_std": 259.27248643506744,
+        "lift_per_100_mean": 0.051241254859687356,
+        "compliance_rate": 0.0,
+        "energy_mean": null,
+        "elapsed_mean_sec": null
+      },
+      "mRMR Unconstrained (MILP)": {
+        "auc_mean": 0.9629984084786128,
+        "auc_std": 0.02738453248443938,
+        "cost_mean": 870.0,
+        "cost_std": 170.29386365926402,
+        "lift_per_100_mean": 0.05598149947689265,
+        "compliance_rate": 0.1,
+        "energy_mean": -2.381382917596656,
+        "elapsed_mean_sec": 0.595764180016704
+      },
+      "mRMR Budget CQM (Local SA)": {
+        "auc_mean": 0.873207796484297,
+        "auc_std": 0.05844688804138653,
+        "cost_mean": 390.0,
+        "cost_std": 137.03203194062976,
+        "lift_per_100_mean": 0.1187738379338209,
+        "compliance_rate": 1.0,
+        "energy_mean": -1.4513310095108631,
+        "elapsed_mean_sec": 0.6951391499955207
+      },
+      "mRMR Budget Exact (MILP)": {
+        "auc_mean": 0.9613716122579469,
+        "auc_std": 0.03736162069290915,
+        "cost_mean": 420.0,
+        "cost_std": 131.65611772087667,
+        "lift_per_100_mean": 0.13617073918466002,
+        "compliance_rate": 1.0,
+        "energy_mean": -2.0081903348626993,
+        "elapsed_mean_sec": 0.5468792000086978
+      }
+    },
+    "breast_cancer_costed": {
+      "Lasso (L1 Top-K)": {
+        "auc_mean": 0.9892523364485981,
+        "auc_std": 0.005000711134782136,
+        "cost_mean": 1210.0,
+        "cost_std": 179.19573407620817,
+        "lift_per_100_mean": 0.041261957555035825,
+        "compliance_rate": 0.0,
+        "energy_mean": null,
+        "elapsed_mean_sec": null
+      },
+      "Greedy Forward (Top-K)": {
+        "auc_mean": 0.9890917056074768,
+        "auc_std": 0.005728507000482851,
+        "cost_mean": 920.0,
+        "cost_std": 322.49030993194197,
+        "lift_per_100_mean": 0.06069358969658327,
+        "compliance_rate": 0.1,
+        "energy_mean": null,
+        "elapsed_mean_sec": null
+      },
+      "mRMR Unconstrained (MILP)": {
+        "auc_mean": 0.9845502336448597,
+        "auc_std": 0.005496640508332774,
+        "cost_mean": 780.0,
+        "cost_std": 122.92725943057184,
+        "lift_per_100_mean": 0.06346004742434357,
+        "compliance_rate": 0.0,
+        "energy_mean": -0.18500609617793123,
+        "elapsed_mean_sec": 1.2742242200300098
+      },
+      "mRMR Budget CQM (Local SA)": {
+        "auc_mean": 0.9859082943925234,
+        "auc_std": 0.006290797909931294,
+        "cost_mean": 450.0,
+        "cost_std": 70.71067811865476,
+        "lift_per_100_mean": 0.1109696261682243,
+        "compliance_rate": 1.0,
+        "energy_mean": 0.6590035715847131,
+        "elapsed_mean_sec": 0.3106979999924079
+      },
+      "mRMR Budget Exact (MILP)": {
+        "auc_mean": 0.9848276869158878,
+        "auc_std": 0.006774347522340234,
+        "cost_mean": 460.0,
+        "cost_std": 69.9205898780101,
+        "lift_per_100_mean": 0.10835183021806853,
+        "compliance_rate": 1.0,
+        "energy_mean": 0.3477641731647323,
+        "elapsed_mean_sec": 1.1593931099632755
+      }
+    }
+  }
+}
